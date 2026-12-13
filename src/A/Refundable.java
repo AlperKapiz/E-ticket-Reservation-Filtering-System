@@ -1,7 +1,7 @@
 package A;
 
 /**
- * Interface that defines the refund behavior for ticket types. 
+ * Interface used for polymorphism that defines the refund behavior for ticket types. 
  */
 
 public interface Refundable {
