@@ -6,17 +6,6 @@ package ticketsystem;
 
 public interface Refundable {
 	
-	/**
-	 * Used to calculate refundable amount. 
-	 * 
-	 * @return refundable amount. 
-	 */
 	public double calculateRefundAmount();
-	
-	/**
-	 * Checks if the ticket is refundable. 
-	 * 
-	 * @return true if the ticket is refundable. 
-	 */
 	public boolean isRefundable();
 }
