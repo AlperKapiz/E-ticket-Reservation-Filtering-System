@@ -1,0 +1,406 @@
+<mxfile host="app.diagrams.net" modified="2026-12-28T20:10:00.000Z" agent="CTIS221-UML-Generator" version="24.7.17">
+  <diagram name="Final UML" id="ctis221-final-uml">
+    <mxGraphModel dx="1422" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="2270" pageHeight="1930" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="cls_main" value="&lt;div&gt;TicketSystemMain&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="160" y="95" width="270" height="84" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_main_attr" value="&lt;div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_main">
+          <mxGeometry y="26" width="270" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_main_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_main">
+          <mxGeometry y="48" width="270" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_main_meth" value="&lt;div&gt;&lt;u&gt;+ main(args: String[]): void&lt;/u&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_main">
+          <mxGeometry y="50" width="270" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user" value="&lt;div&gt;User&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="700" y="85" width="350" height="312" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user_attr" value="&lt;div&gt;- id: int&lt;/div&gt;&lt;div&gt;- username: String&lt;/div&gt;&lt;div&gt;- password: String&lt;/div&gt;&lt;div&gt;- purchasedTickets: ArrayList&amp;lt;Ticket&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_user">
+          <mxGeometry y="26" width="350" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_user">
+          <mxGeometry y="114" width="350" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_user_meth" value="&lt;div&gt;+ User(int, String, String)&lt;/div&gt;&lt;div&gt;+ getId(): int&lt;/div&gt;&lt;div&gt;+ getUsername(): String&lt;/div&gt;&lt;div&gt;+ getPassword(): String&lt;/div&gt;&lt;div&gt;+ addTicket(ticket: Ticket): void&lt;/div&gt;&lt;div&gt;+ removeTicket(ticketId: int): boolean&lt;/div&gt;&lt;div&gt;+ getPurchasedTickets(): ArrayList&amp;lt;Ticket&amp;gt;&lt;/div&gt;&lt;div&gt;+ equals(obj: Object): boolean&lt;/div&gt;&lt;div&gt;+ hashCode(): int&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_user">
+          <mxGeometry y="116" width="350" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="iface_refundable" value="&lt;div style=&quot;font-weight:normal;&quot;&gt;«interface»&lt;/div&gt;&lt;div&gt;Refundable&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1225" y="85" width="270" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="iface_refundable_attr" value="&lt;div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="iface_refundable">
+          <mxGeometry y="42" width="270" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="iface_refundable_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="iface_refundable">
+          <mxGeometry y="64" width="270" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="iface_refundable_meth" value="&lt;div&gt;+ calculateRefundAmount(): double&lt;/div&gt;&lt;div&gt;+ isRefundable(): boolean&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="iface_refundable">
+          <mxGeometry y="66" width="270" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_route" value="&lt;div&gt;Route&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1765" y="85" width="440" height="348" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_route_attr" value="&lt;div&gt;- routeId: int&lt;/div&gt;&lt;div&gt;- routeName: String&lt;/div&gt;&lt;div&gt;- departureCity: String&lt;/div&gt;&lt;div&gt;- arrivalCity: String&lt;/div&gt;&lt;div&gt;&lt;u&gt;- totalRoutes: int&lt;/u&gt;&lt;/div&gt;&lt;div&gt;- flights: ArrayList&amp;lt;Flight&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_route">
+          <mxGeometry y="26" width="440" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_route_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_route">
+          <mxGeometry y="150" width="440" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_route_meth" value="&lt;div&gt;+ Route(int, String, String, String)&lt;/div&gt;&lt;div&gt;+ getRouteId(): int&lt;/div&gt;&lt;div&gt;+ getRouteName(): String&lt;/div&gt;&lt;div&gt;+ getDepartureCity(): String&lt;/div&gt;&lt;div&gt;+ getArrivalCity(): String&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ getTotalRoutes(): int&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;~ setTotalRoutes(count: int): void&lt;/u&gt;&lt;/div&gt;&lt;div&gt;+ addFlight(int, String, String): Flight&lt;/div&gt;&lt;div&gt;+ getFlights(): ArrayList&amp;lt;Flight&amp;gt;&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_route">
+          <mxGeometry y="152" width="440" height="196" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_system" value="&lt;div&gt;TicketSystem&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="245" width="515" height="654" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_system_attr" value="&lt;div&gt;&lt;u&gt;- tickets: ArrayList&amp;lt;Ticket&amp;gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;- routes: ArrayList&amp;lt;Route&amp;gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;- users: HashSet&amp;lt;User&amp;gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;- listeners: ArrayList&amp;lt;TicketSystemListener&amp;gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ DEFAULT_DATA_FILE: String = &amp;quot;data/tickets_data.txt&amp;quot;&lt;/u&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_system">
+          <mxGeometry y="26" width="515" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_system_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_system">
+          <mxGeometry y="132" width="515" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_system_meth" value="&lt;div&gt;&lt;u&gt;+ addUser(user: User): boolean&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ addRoute(route: Route): boolean&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ addFlightToRoute(int, int, String, String): Flight&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ addTicket(userId: int, ticket: Ticket): void&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ &amp;lt;T&amp;gt; displayList(list: ArrayList&amp;lt;T&amp;gt;): String&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ displayAllTickets(): String&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ displayAllRoutes(): String&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ displayAllUsers(): String&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ searchTicketById(ticketId: int): Ticket&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ searchTicketsByPrice(maxPrice: double): SearchResult&amp;lt;Ticket&amp;gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ deleteTicket(ticketId: int): boolean&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ calculateTotalRevenue(): double&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ calculateTotalRefunds(): double&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ getSortedTicketsByPrice(): ArrayList&amp;lt;Ticket&amp;gt;&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ addListener(listener: TicketSystemListener): void&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;- notifyListeners(event: TicketEvent): void&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ getAuditedOperationsReport(): String&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ saveData(filePath: String): void&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ loadData(filePath: String): void&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ initializeData(): void&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ clearAll(): void&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ findUserById(userId: int): User&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ findFlightById(flightId: int): Flight&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ getUserLabels(): String[]&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ getAllFlightLabels(): String[]&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ getTicketCount(): int&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;- findRouteById(routeId: int): Route&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;- findOwnerUserId(ticketId: int): int&lt;/u&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_system">
+          <mxGeometry y="134" width="515" height="520" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_ticket" value="&lt;div style=&quot;font-weight:normal;&quot;&gt;«abstract»&lt;/div&gt;&lt;div&gt;&lt;i&gt;Ticket&lt;/i&gt;&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1140" y="275" width="440" height="382" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_ticket_attr" value="&lt;div&gt;- ticketId: int&lt;/div&gt;&lt;div&gt;# flight: Flight&lt;/div&gt;&lt;div&gt;# basePrice: double&lt;/div&gt;&lt;div&gt;- seatNumber: String&lt;/div&gt;&lt;div&gt;&lt;u&gt;- totalTickets: int&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ TAX_RATE: double = 0.18&lt;/u&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_ticket">
+          <mxGeometry y="42" width="440" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_ticket_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_ticket">
+          <mxGeometry y="166" width="440" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_ticket_meth" value="&lt;div&gt;+ Ticket(int, Flight, double, String)&lt;/div&gt;&lt;div&gt;+ getTicketId(): int&lt;/div&gt;&lt;div&gt;+ getFlight(): Flight&lt;/div&gt;&lt;div&gt;+ getBasePrice(): double&lt;/div&gt;&lt;div&gt;+ getSeatNumber(): String&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ getTotalTickets(): int&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;~ setTotalTickets(count: int): void&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;i&gt;+ calculateTotalPrice(): double&lt;/i&gt;&lt;/div&gt;&lt;div&gt;+ equals(obj: Object): boolean&lt;/div&gt;&lt;div&gt;+ hashCode(): int&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_ticket">
+          <mxGeometry y="168" width="440" height="214" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_flight" value="&lt;div&gt;Flight&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1800" y="560" width="375" height="204" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_flight_attr" value="&lt;div&gt;- flightId: int&lt;/div&gt;&lt;div&gt;- departureTime: String&lt;/div&gt;&lt;div&gt;- arrivalTime: String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_flight">
+          <mxGeometry y="26" width="375" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_flight_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_flight">
+          <mxGeometry y="96" width="375" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_flight_meth" value="&lt;div&gt;+ Flight(int, String, String)&lt;/div&gt;&lt;div&gt;+ getFlightId(): int&lt;/div&gt;&lt;div&gt;+ getDepartureTime(): String&lt;/div&gt;&lt;div&gt;+ getArrivalTime(): String&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_flight">
+          <mxGeometry y="98" width="375" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_economy" value="&lt;div&gt;EconomyTicket&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="725" y="775" width="450" height="222" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_economy_attr" value="&lt;div&gt;- hasMeal: boolean&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ MEAL_FEE: double = 150.0&lt;/u&gt;&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ MIN_REFUNDABLE_PRICE: double = 500.0&lt;/u&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_economy">
+          <mxGeometry y="26" width="450" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_economy_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_economy">
+          <mxGeometry y="96" width="450" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_economy_meth" value="&lt;div&gt;+ EconomyTicket(int, Flight, double, String, boolean)&lt;/div&gt;&lt;div&gt;+ hasMeal(): boolean&lt;/div&gt;&lt;div&gt;+ calculateTotalPrice(): double&lt;/div&gt;&lt;div&gt;+ calculateRefundAmount(): double&lt;/div&gt;&lt;div&gt;+ isRefundable(): boolean&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_economy">
+          <mxGeometry y="98" width="450" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_business" value="&lt;div&gt;BusinessTicket&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1215" y="775" width="475" height="240" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_business_attr" value="&lt;div&gt;- extraBaggageKg: int&lt;/div&gt;&lt;div&gt;- serviceFee: double&lt;/div&gt;&lt;div&gt;&lt;u&gt;+ EXTRA_KG_RATE: double = 50.0&lt;/u&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_business">
+          <mxGeometry y="26" width="475" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_business_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_business">
+          <mxGeometry y="96" width="475" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_business_meth" value="&lt;div&gt;+ BusinessTicket(int, Flight, double, String, int, double)&lt;/div&gt;&lt;div&gt;+ getExtraBaggageKg(): int&lt;/div&gt;&lt;div&gt;+ getServiceFee(): double&lt;/div&gt;&lt;div&gt;+ calculateTotalPrice(): double&lt;/div&gt;&lt;div&gt;+ calculateRefundAmount(): double&lt;/div&gt;&lt;div&gt;+ isRefundable(): boolean&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_business">
+          <mxGeometry y="98" width="475" height="142" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_search_result" value="&lt;div&gt;SearchResult&amp;lt;T&amp;gt;&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="1005" width="355" height="168" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_search_result_attr" value="&lt;div&gt;- items: ArrayList&amp;lt;T&amp;gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_search_result">
+          <mxGeometry y="26" width="355" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_search_result_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_search_result">
+          <mxGeometry y="60" width="355" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_search_result_meth" value="&lt;div&gt;+ SearchResult(items: ArrayList&amp;lt;T&amp;gt;)&lt;/div&gt;&lt;div&gt;+ getItems(): ArrayList&amp;lt;T&amp;gt;&lt;/div&gt;&lt;div&gt;+ getCount(): int&lt;/div&gt;&lt;div&gt;+ isEmpty(): boolean&lt;/div&gt;&lt;div&gt;+ results(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_search_result">
+          <mxGeometry y="62" width="355" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="ann_audit" value="&lt;div style=&quot;font-weight:normal;&quot;&gt;«annotation»&lt;/div&gt;&lt;div&gt;AuditAction&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="1245" width="300" height="118" as="geometry" />
+        </mxCell>
+        <mxCell id="ann_audit_attr" value="&lt;div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="ann_audit">
+          <mxGeometry y="42" width="300" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="ann_audit_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="ann_audit">
+          <mxGeometry y="64" width="300" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="ann_audit_meth" value="&lt;div&gt;+ description(): String&lt;/div&gt;&lt;div&gt;+ category(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="ann_audit">
+          <mxGeometry y="66" width="300" height="52" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_exception" value="&lt;div style=&quot;font-weight:normal;&quot;&gt;«exception»&lt;/div&gt;&lt;div&gt;InvalidTicketException&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="495" y="1245" width="375" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_exception_attr" value="&lt;div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_exception">
+          <mxGeometry y="42" width="375" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_exception_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_exception">
+          <mxGeometry y="64" width="375" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_exception_meth" value="&lt;div&gt;+ InvalidTicketException(message: String)&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_exception">
+          <mxGeometry y="66" width="375" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="iface_listener" value="&lt;div style=&quot;font-weight:normal;&quot;&gt;«interface»&lt;/div&gt;&lt;div&gt;TicketSystemListener&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="955" y="1245" width="370" height="100" as="geometry" />
+        </mxCell>
+        <mxCell id="iface_listener_attr" value="&lt;div&gt;&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="iface_listener">
+          <mxGeometry y="42" width="370" height="22" as="geometry" />
+        </mxCell>
+        <mxCell id="iface_listener_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="iface_listener">
+          <mxGeometry y="64" width="370" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="iface_listener_meth" value="&lt;div&gt;+ onTicketChanged(event: TicketEvent): void&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="iface_listener">
+          <mxGeometry y="66" width="370" height="34" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_event" value="&lt;div&gt;TicketEvent&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1470" y="1175" width="405" height="204" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_event_attr" value="&lt;div&gt;- eventType: String&lt;/div&gt;&lt;div&gt;- ticket: Ticket&lt;/div&gt;&lt;div&gt;- message: String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_event">
+          <mxGeometry y="26" width="405" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_event_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="cls_event">
+          <mxGeometry y="96" width="405" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="cls_event_meth" value="&lt;div&gt;+ TicketEvent(String, Ticket, String)&lt;/div&gt;&lt;div&gt;+ getEventType(): String&lt;/div&gt;&lt;div&gt;+ getTicket(): Ticket&lt;/div&gt;&lt;div&gt;+ getMessage(): String&lt;/div&gt;&lt;div&gt;+ toString(): String&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="cls_event">
+          <mxGeometry y="98" width="405" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_add" value="&lt;div style=&quot;font-weight:normal;&quot;&gt;«GUI / JFrame»&lt;/div&gt;&lt;div&gt;AddTicketFrame&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="460" y="1465" width="360" height="364" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_add_attr" value="&lt;div&gt;- contentPane: JPanel&lt;/div&gt;&lt;div&gt;- cmbTicketType: JComboBox&amp;lt;String&amp;gt;&lt;/div&gt;&lt;div&gt;- cmbUser: JComboBox&amp;lt;String&amp;gt;&lt;/div&gt;&lt;div&gt;- cmbFlight: JComboBox&amp;lt;String&amp;gt;&lt;/div&gt;&lt;div&gt;- txtTicketId: JTextField&lt;/div&gt;&lt;div&gt;- txtBasePrice: JTextField&lt;/div&gt;&lt;div&gt;- txtSeatNumber: JTextField&lt;/div&gt;&lt;div&gt;- chkHasMeal: JCheckBox&lt;/div&gt;&lt;div&gt;- txtExtraBaggage: JTextField&lt;/div&gt;&lt;div&gt;- txtServiceFee: JTextField&lt;/div&gt;&lt;div&gt;- lblStatus: JLabel&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="gui_add">
+          <mxGeometry y="42" width="360" height="214" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_add_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="gui_add">
+          <mxGeometry y="256" width="360" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_add_meth" value="&lt;div&gt;+ AddTicketFrame()&lt;/div&gt;&lt;div&gt;+ refreshCombos(): void&lt;/div&gt;&lt;div&gt;- updateFieldState(): void&lt;/div&gt;&lt;div&gt;- handleAddTicket(): void&lt;/div&gt;&lt;div&gt;- clearFields(): void&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="gui_add">
+          <mxGeometry y="258" width="360" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_main" value="&lt;div style=&quot;font-weight:normal;&quot;&gt;«GUI / JFrame»&lt;/div&gt;&lt;div&gt;MainFrame&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="945" y="1465" width="390" height="274" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_main_attr" value="&lt;div&gt;- contentPane: JPanel&lt;/div&gt;&lt;div&gt;- displayArea: JTextArea&lt;/div&gt;&lt;div&gt;- eventLogArea: JTextArea&lt;/div&gt;&lt;div&gt;- lblStatus: JLabel&lt;/div&gt;&lt;div&gt;- addTicketFrame: AddTicketFrame&lt;/div&gt;&lt;div&gt;- searchManageFrame: SearchManageFrame&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="gui_main">
+          <mxGeometry y="42" width="390" height="124" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_main_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="gui_main">
+          <mxGeometry y="166" width="390" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_main_meth" value="&lt;div&gt;+ MainFrame()&lt;/div&gt;&lt;div&gt;+ refreshTicketDisplay(): void&lt;/div&gt;&lt;div&gt;+ onTicketChanged(event: TicketEvent): void&lt;/div&gt;&lt;div&gt;- handleSaveData(): void&lt;/div&gt;&lt;div&gt;- handleLoadData(): void&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="gui_main">
+          <mxGeometry y="168" width="390" height="106" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_search" value="&lt;div style=&quot;font-weight:normal;&quot;&gt;«GUI / JFrame»&lt;/div&gt;&lt;div&gt;SearchManageFrame&lt;/div&gt;" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=42;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="1460" y="1465" width="350" height="220" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_search_attr" value="&lt;div&gt;- contentPane: JPanel&lt;/div&gt;&lt;div&gt;- txtTicketId: JTextField&lt;/div&gt;&lt;div&gt;- txtMaxPrice: JTextField&lt;/div&gt;&lt;div&gt;- resultArea: JTextArea&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="gui_search">
+          <mxGeometry y="42" width="350" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_search_sep" value="" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;labelPerimeter=1;" vertex="1" parent="gui_search">
+          <mxGeometry y="130" width="350" height="2" as="geometry" />
+        </mxCell>
+        <mxCell id="gui_search_meth" value="&lt;div&gt;+ SearchManageFrame()&lt;/div&gt;&lt;div&gt;- handleSearchById(): void&lt;/div&gt;&lt;div&gt;- handleDeleteTicket(): void&lt;/div&gt;&lt;div&gt;- handleSearchByPrice(): void&lt;/div&gt;" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" vertex="1" parent="gui_search">
+          <mxGeometry y="132" width="350" height="88" as="geometry" />
+        </mxCell>
+        <mxCell id="e_main_sys" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.3398;entryY=0.0;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="cls_main" target="cls_system">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_main_mainframe" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="cls_main" target="gui_main">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="18" y="137" />
+              <mxPoint x="18" y="1890" />
+              <mxPoint x="1140" y="1890" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sys_user" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.0;exitY=0.13;exitDx=0;exitDy=0;entryX=0.0;entryY=0.7853;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=0;endArrow=open;endFill=0;" edge="1" parent="1" source="cls_system" target="cls_user">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_user_msrc" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="636" y="308" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_user_mdst" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="663" y="308" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_ticket" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.0;exitY=0.3976;exitDx=0;exitDy=0;entryX=0.0;entryY=0.6021;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=0;endArrow=open;endFill=0;" edge="1" parent="1" source="cls_system" target="cls_ticket">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_ticket_msrc" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="636" y="483" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_ticket_mdst" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1101" y="483" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_route" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.8738;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=0;endArrow=open;endFill=0;" edge="1" parent="1" source="cls_system" target="cls_route">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="570" y="52" />
+              <mxPoint x="1985" y="52" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sys_route_msrc" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="571" y="219" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_route_mdst" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1994" y="61" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_user_ticket" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.0;exitY=0.8333;exitDx=0;exitDy=0;entryX=0.0;entryY=0.1832;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=0;endArrow=open;endFill=0;" edge="1" parent="1" source="cls_user" target="cls_ticket">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_user_ticket_msrc" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1051" y="323" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_user_ticket_mdst" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1103" y="323" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ticket_ref" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;endArrow=block;endFill=0;dashed=1;" edge="1" parent="1" source="cls_ticket" target="iface_refundable">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_eco_ticket" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.3977;entryY=1.0;entryDx=0;entryDy=0;endArrow=block;endFill=0;" edge="1" parent="1" source="cls_economy" target="cls_ticket">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="950" y="718" />
+              <mxPoint x="1315" y="718" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_biz_ticket" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.4989;exitY=0.0;exitDx=0;exitDy=0;entryX=0.6023;entryY=1.0;entryDx=0;entryDy=0;endArrow=block;endFill=0;" edge="1" parent="1" source="cls_business" target="cls_ticket">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1452" y="718" />
+              <mxPoint x="1405" y="718" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_route_flight" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.4933;entryY=0.0;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=1;endArrow=open;endFill=0;" edge="1" parent="1" source="cls_route" target="cls_flight">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_route_flight_msrc" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1986" y="441" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_route_flight_mdst" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1994" y="536" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ticket_flight" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.0;exitY=0.8115;exitDx=0;exitDy=0;entryX=0.0;entryY=0.1225;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" parent="1" source="cls_ticket" target="cls_flight">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ticket_flight_msrc" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1587" y="563" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_ticket_flight_mdst" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1767" y="563" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_listener" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.0;exitY=0.9633;exitDx=0;exitDy=0;entryX=0.5;entryY=0.0;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=0;endArrow=open;endFill=0;" edge="1" parent="1" source="cls_system" target="iface_listener">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="665" y="875" />
+              <mxPoint x="665" y="1110" />
+              <mxPoint x="1140" y="1110" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_sys_listener_msrc" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="638" y="853" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_listener_mdst" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1149" y="1220" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_event" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.0;exitY=0.9021;exitDx=0;exitDy=0;entryX=0.3457;entryY=0.0;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="cls_system" target="cls_event">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="695" y="835" />
+              <mxPoint x="695" y="1070" />
+              <mxPoint x="1610" y="1070" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_listener_event" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.0;exitY=0.5;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5882;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="iface_listener" target="cls_event">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_event_ticket" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.6667;exitY=0.0;exitDx=0;exitDy=0;entryX=1.0;entryY=0.9293;entryDx=0;entryDy=0;endArrow=open;endFill=0;" edge="1" parent="1" source="cls_event" target="cls_ticket">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1740" y="630" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_event_ticket_msrc" value="0..*" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1749" y="1151" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_event_ticket_mdst" value="0..1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1589" y="633" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_search" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.3398;exitY=1.0;exitDx=0;exitDy=0;entryX=0.493;entryY=0.0;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="cls_system" target="cls_search_result">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_exc" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.8544;exitY=1.0;exitDx=0;exitDy=0;entryX=0.1733;entryY=0.0;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="cls_system" target="cls_exception">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_sys_audit" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.0;exitY=0.9327;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="cls_system" target="ann_audit">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="92" y="855" />
+              <mxPoint x="92" y="1304" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mainframe_listener" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=0.0;exitDx=0;exitDy=0;entryX=0.5;entryY=1.0;entryDx=0;entryDy=0;endArrow=block;endFill=0;dashed=1;" edge="1" parent="1" source="gui_main" target="iface_listener">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_main_add" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.0;exitY=0.5109;exitDx=0;exitDy=0;entryX=1.0;entryY=0.3846;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=0;endArrow=open;endFill=0;" edge="1" parent="1" source="gui_main" target="gui_add">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_main_add_msrc" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="910" y="1583" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_main_add_mdst" value="0..1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="829" y="1583" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_main_search" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1.0;exitY=0.4015;exitDx=0;exitDy=0;entryX=0.0;entryY=0.5;entryDx=0;entryDy=0;startArrow=diamondThin;startFill=0;endArrow=open;endFill=0;" edge="1" parent="1" source="gui_main" target="gui_search">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e_main_search_msrc" value="1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1340" y="1553" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_main_search_mdst" value="0..1" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1421" y="1553" width="32" height="20" as="geometry" />
+        </mxCell>
+        <mxCell id="e_addframe_sys" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.0;exitY=0.4945;exitDx=0;exitDy=0;entryX=0.0;entryY=0.8563;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="gui_add" target="cls_system">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="68" y="1645" />
+              <mxPoint x="68" y="805" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_mainframe_sys" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.2436;exitY=1.0;exitDx=0;exitDy=0;entryX=0.0;entryY=0.7798;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="gui_main" target="cls_system">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1040" y="1855" />
+              <mxPoint x="44" y="1855" />
+              <mxPoint x="44" y="755" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_search_sys" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1.0;exitDx=0;exitDy=0;entryX=0.6893;entryY=0.0;entryDx=0;entryDy=0;endArrow=open;endFill=0;dashed=1;" edge="1" parent="1" source="gui_search" target="cls_system">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="1635" y="1890" />
+              <mxPoint x="2230" y="1890" />
+              <mxPoint x="2230" y="22" />
+              <mxPoint x="475" y="22" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
